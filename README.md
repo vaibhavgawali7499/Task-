@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task Tracker
 
 A full-stack task-tracker web application built with **React (TypeScript + Vite)**, **FastAPI (Python)**, and **PostgreSQL** as a separate database server.
@@ -89,3 +90,6 @@ TEST_DATABASE_URL=postgresql+psycopg://postgres:postgres@localhost:5432/tasktrac
   1. Provision a managed **PostgreSQL** database (e.g., Render, Railway, Neon, or Supabase).
   2. Deploy `backend/` as a Python/Docker web service with `DATABASE_URL`, a strong `JWT_SECRET_KEY`, and `CORS_ORIGINS` set to your frontend domain.
   3. Deploy `frontend/` (static build via `npm run build`, or the `frontend/Dockerfile` with `VITE_API_URL` pointing to your deployed backend URL).
+=======
+# Task-
+>>>>>>> 43ff89a51343ee3bebadca8f78ea036e4de5b7a7
